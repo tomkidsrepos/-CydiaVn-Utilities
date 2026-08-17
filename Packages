@@ -1,0 +1,38 @@
+Package: com.saurik.impactor
+Version: 0.9.17+53.g3daccc9
+Architecture: iphoneos-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Depends: firmware (>= 7.1), firmware (<= 9.0.2)
+Breaks: com.saurik.patych (<< 1.0.1)
+Filename: ./Impactor_0.9.17+53.g3daccc9.deb
+Size: 287862
+MD5sum: 7b002b32c58224a7d2847b46e7104d40
+SHA1: a31274a34849eaea6524b8baad5e1375a45a16f0
+SHA256: a9d49b198a8f7b63ffaaa81ce16bbd6ad51f301d80598e3ad94f8543dbebcc40
+Section: Utilities
+Priority: optional
+Description: on-device device management utility
+Tag: purpose::uikit, role::enduser
+Author: Jay Freeman (saurik) <saurik@saurik.com>
+Depiction: http://cydia.saurik.com/info/com.saurik.impactor/
+Icon: file:///Applications/Impactor.app/Icon-60.png
+Name: Cydia Impactor
+
+Package: vn.gsm.acutil
+Version: 0.1.16-1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 52
+Depends: gsmicon, shell-cmds, vn.gsm.sam (>= 0.1.15)
+Conflicts: com.bingner.samprefs (<< 0.1.7-1), com.bingner.pushutil, vn.gsm.samprefs (<< 0.1.7-1), vn.gsm.pushutil
+Replaces: com.bingner.samprefs (<< 0.1.7-1), com.bingner.pushutil, vn.gsm.samprefs (<< 0.1.7-1), vn.gsm.pushutil
+Filename: ./acutil_0.1.16-1.deb
+Size: 18544
+MD5sum: 00f8d3982feca77d0f6bb49221d3984b
+SHA1: da0e47b8c017ce4151433a5c38cdc48d19cf2805
+SHA256: 902f41acac7f97dad96c6333ddb652adfbc7efe4c15f8adcf22ae265463b8e6c
+Section: Utilities
+Description: ACUtil is a utility to backup and restore activation records
+Author: sbingner <repo@cydia.vn>
+Name: ACUtil
+
