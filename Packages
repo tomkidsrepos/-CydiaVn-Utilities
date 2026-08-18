@@ -1,0 +1,127 @@
+Package: com.saurik.impactor
+Version: 0.9.17+53.g3daccc9
+Architecture: iphoneos-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Depends: firmware (>= 7.1), firmware (<= 9.0.2)
+Breaks: com.saurik.patych (<< 1.0.1)
+Filename: ./Impactor_0.9.17+53.g3daccc9.deb
+Size: 287862
+MD5sum: 7b002b32c58224a7d2847b46e7104d40
+SHA1: a31274a34849eaea6524b8baad5e1375a45a16f0
+SHA256: a9d49b198a8f7b63ffaaa81ce16bbd6ad51f301d80598e3ad94f8543dbebcc40
+Section: Utilities
+Priority: optional
+Description: on-device device management utility
+Tag: purpose::uikit, role::enduser
+Author: Jay Freeman (saurik) <saurik@saurik.com>
+Depiction: http://cydia.saurik.com/info/com.saurik.impactor/
+Icon: file:///Applications/Impactor.app/Icon-60.png
+Name: Cydia Impactor
+
+Package: gsm.videorec3.full
+Version: 3.1.0.1
+Architecture: iphoneos-arm
+Maintainer: GSMVN Team <support@gsm.vn>
+Filename: ./VideoRecorderFull3.0.deb
+Size: 561980
+MD5sum: 64557642b521177c8ffb136b57963fa8
+SHA1: c5b7ed13cab74377bb495afcb77c38d1440acda9
+SHA256: b4bc4e017334c774dfdb5782f789b9ba37f356d51a62364251ac8db2ea6de323
+Section: !GSMVN For OS3.0
+Description: iPhone Video Recorder for 3.0
+Author: DreamCatcher <support@iphonevideorecorder.com>
+Depiction: http://iphone.gsm.vn/moreinfo/videorec3.html
+Name: Video Recorder For 3.0
+Sponsr: GSMVN Team <support@gsm.vn>
+
+Package: vn.gsm.2x2foldericons
+Version: 1.0-1
+Architecture: iphoneos-arm
+Maintainer: Cydia.vn <repo@cydia.vn>
+Installed-Size: 41
+Depends: firmware (>= 4.0), mobilesubstrate, preferenceloader
+Filename: ./2x2foldericons_1.0-1.deb
+Size: 21810
+MD5sum: 22cfb3aa342660b577bd641c01646be3
+SHA1: d2ce31b0417027f01fc7d78246731d7660d58ddf
+SHA256: 94b064885e96e954f8f014f1cd913be74703e4865aea9209675741bc0549d7d3
+Section: !GSMVN-Tweaks
+Homepage: http://cydia.vn/
+Description: 2x2 Folder Icons for ayecon benchmark iOS theme.
+Author: Surenix <repo@cydia.vn>
+Depiction: http://cydia.gsm.vn/t4011/
+Name: 2x2 Folder Icons
+Sponsor: Cydia.vn Blog's <http://cydia.vn/>
+
+Package: vn.gsm.acutil
+Version: 0.1.16-1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <repo@cydia.vn>
+Installed-Size: 52
+Depends: gsmicon, shell-cmds, vn.gsm.sam (>= 0.1.15)
+Conflicts: com.bingner.samprefs (<< 0.1.7-1), com.bingner.pushutil, vn.gsm.samprefs (<< 0.1.7-1), vn.gsm.pushutil
+Replaces: com.bingner.samprefs (<< 0.1.7-1), com.bingner.pushutil, vn.gsm.samprefs (<< 0.1.7-1), vn.gsm.pushutil
+Filename: ./acutil_0.1.16-1.deb
+Size: 18544
+MD5sum: 00f8d3982feca77d0f6bb49221d3984b
+SHA1: da0e47b8c017ce4151433a5c38cdc48d19cf2805
+SHA256: 902f41acac7f97dad96c6333ddb652adfbc7efe4c15f8adcf22ae265463b8e6c
+Section: Utilities
+Description: ACUtil is a utility to backup and restore activation records
+Author: sbingner <repo@cydia.vn>
+Name: ACUtil
+
+Package: vn.gsm.attachmentsaveros4
+Version: 1.4.0
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Pre-Depends: firmware (>= 3.0)
+Depends: gsmicon, mobilesubstrate
+Filename: ./attachmentsaver_1.4.0.deb
+Size: 40626
+MD5sum: afabee6539dfc9c9531f07cad52fb4e3
+SHA1: f4046013b7fed723b20bcc71241dcdee420cc382
+SHA256: a9454b928d9dad0334df37e2356e76945c32aeec28ecc7f7a8d3b92b634d96bf
+Section: !GSMVN-iOS4
+Description: [iOS4] Mail.app Attachment Saver as it was meant to be.
+Author: Youssef Francis <att.saver@gmail.com>
+Depiction: http://iphone.gsm.vn/moreinfo/attachmentsaveros4.php
+Name: AttachmentSaver iOS4
+
+Package: vn.gsm.camerabuttons
+Version: 1.0-1
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gs.vn>
+Installed-Size: 64
+Depends: firmware (>= 4.0), mobilesubstrate, preferenceloader, gsmicon
+Filename: ./CameraButtons_1.0-1.deb
+Size: 28658
+MD5sum: 10fe31b1c97584230d6cdd52abdca8d2
+SHA1: e0b4ba42c89c12488d10bf1a97a7f945b781e7ea
+SHA256: 5b6c199dd550aa6463e8598ef98f3a934ed59489e6ce012121b62fd538af3a11
+Section: !GSMVN-iOS4
+Homepage: http://cydia.gsm.vn/t88/
+Description: take Camera pics w/ volume keys & more
+Author: Camera Buttons <camerabuttons@gmail.com>
+Depiction: http://iphone.gsm.vn/
+Name: CameraButtons
+
+Package: vn.gsm.frash
+Version: 0.02
+Architecture: iphoneos-arm
+Maintainer: Thieu.Bocap <support@gsm.vn>
+Depends: gsmicon, gsc.armv7
+Conflicts: net.ozzapoo.frash, frash
+Filename: ./Frash-0.02.deb
+Size: 12191554
+MD5sum: 7a8f251bc23cc0e2e6ba23cf9de1b801
+SHA1: a55964467f0c6bae50d4a7b4fd548b3a80dae9c0
+SHA256: 79b0079409bc95f0ac720050df46d0dca5ea6558132e350d810bd952570ce33c
+Section: !GSMVN-iOS4
+Priority: optional
+Homepage: http://github.com/comex/frash
+Description: Plugin giúp xem Flash trực tiếp trên Safari cho iPhone 4, iPhone 3GS, iTouch 3G chạy iOS4 & iPad chạy OS3.2.x!
+Author: comex <comexk@gmail.com>
+Depiction: http://iphone.gsm.vn/moreinfo/frash.php
+Name: frash
+
